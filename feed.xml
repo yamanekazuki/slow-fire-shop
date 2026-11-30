@@ -6,7 +6,14 @@
   <atom:link href="https://an-bbq.jp/feed.xml" rel="self" type="application/rss+xml"/>
   <description>火入れの科学と、場をつくる哲学。海外BBQのすべてを発信するメディア。</description>
   <language>ja-JP</language>
-  <lastBuildDate>Fri, 27 Nov 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>冷めたプルドポークを配らない——熱々を切らさない「2回戻し」配膳設計</title>
+    <link>https://an-bbq.jp/journal/articles/hot-pulled-pork-serving-design.html</link>
+    <guid>https://an-bbq.jp/journal/articles/hot-pulled-pork-serving-design.html</guid>
+    <pubDate>Mon, 30 Nov 2026 07:00:00 +0900</pubDate>
+    <description>せっかくのプルドポークが配る頃には冷めてパサつく——その原因は保温ではなく配膳の設計です。中心97℃から逆算し、ほぐすタイミング・小分け・再加熱の数値で熱々を切らさない段取りを具体的にまとめました。</description>
+  </item>
   <item>
     <title>スーパーの豚こま・鶏むね・舞茸が別物になる、蓋付きグリルの温度ロジック</title>
     <link>https://an-bbq.jp/journal/articles/supermarket-food-lid-grill-logic.html</link>
