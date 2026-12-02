@@ -6,7 +6,14 @@
   <atom:link href="https://an-bbq.jp/feed.xml" rel="self" type="application/rss+xml"/>
   <description>火入れの科学と、場をつくる哲学。海外BBQのすべてを発信するメディア。</description>
   <language>ja-JP</language>
-  <lastBuildDate>Mon, 30 Nov 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>飽きさせないYORON BBQの皿構成——肉2種+シーフード+副菜を「味の起伏」で組む</title>
+    <link>https://an-bbq.jp/journal/articles/yoron-bbq-menu-variety-design.html</link>
+    <guid>https://an-bbq.jp/journal/articles/yoron-bbq-menu-variety-design.html</guid>
+    <pubDate>Thu, 03 Dec 2026 07:00:00 +0900</pubDate>
+    <description>肉2〜3種にシーフードと副菜を足すと、なぜ最後まで飽きないのか。味の濃淡・温度・塩分の起伏から逆算して組む具体的な皿構成を、分量と火入れ数値つきで解説します。</description>
+  </item>
   <item>
     <title>冷めたプルドポークを配らない——熱々を切らさない「2回戻し」配膳設計</title>
     <link>https://an-bbq.jp/journal/articles/hot-pulled-pork-serving-design.html</link>
