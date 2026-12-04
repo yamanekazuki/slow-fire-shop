@@ -6,7 +6,14 @@
   <atom:link href="https://an-bbq.jp/feed.xml" rel="self" type="application/rss+xml"/>
   <description>火入れの科学と、場をつくる哲学。海外BBQのすべてを発信するメディア。</description>
   <language>ja-JP</language>
-  <lastBuildDate>Thu, 03 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>BBQ場の5時間枠を4人で回す完全台本——到着15分で着火、3時間半で食べ切る設計</title>
+    <link>https://an-bbq.jp/journal/articles/five-hour-bbq-timeline-plan.html</link>
+    <guid>https://an-bbq.jp/journal/articles/five-hour-bbq-timeline-plan.html</guid>
+    <pubDate>Fri, 04 Dec 2026 07:00:00 +0900</pubDate>
+    <description>BBQ場の5時間利用枠を「到着から撤収まで」逆算して設計する実践タイムライン。着火15分、3時間半で食べ切り、残り1時間で片付けまで。温度と時間を数値で全部示します。</description>
+  </item>
   <item>
     <title>飽きさせないYORON BBQの皿構成——肉2種+シーフード+副菜を「味の起伏」で組む</title>
     <link>https://an-bbq.jp/journal/articles/yoron-bbq-menu-variety-design.html</link>
