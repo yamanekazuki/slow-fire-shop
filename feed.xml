@@ -6,7 +6,14 @@
   <atom:link href="https://an-bbq.jp/feed.xml" rel="self" type="application/rss+xml"/>
   <description>火入れの科学と、場をつくる哲学。海外BBQのすべてを発信するメディア。</description>
   <language>ja-JP</language>
-  <lastBuildDate>Fri, 04 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>直火で黒焦げのBBQを卒業する——「中はカスカス」を終わらせる火入れの転換</title>
+    <link>https://an-bbq.jp/journal/articles/escape-direct-fire-bbq.html</link>
+    <guid>https://an-bbq.jp/journal/articles/escape-direct-fire-bbq.html</guid>
+    <pubDate>Mon, 07 Dec 2026 07:00:00 +0900</pubDate>
+    <description>直火高温で焦がすだけのBBQはなぜ「面倒なわりに美味しくない」のか。原因を科学で解き明かし、蓋付きグリルのツーゾーンで水分を保つ火入れへ切り替える具体手順を、食材別の温度と時間で丁寧に解説します。</description>
+  </item>
   <item>
     <title>BBQ場の5時間枠を4人で回す完全台本——到着15分で着火、3時間半で食べ切る設計</title>
     <link>https://an-bbq.jp/journal/articles/five-hour-bbq-timeline-plan.html</link>
