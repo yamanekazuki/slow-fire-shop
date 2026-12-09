@@ -6,7 +6,14 @@
   <atom:link href="https://an-bbq.jp/feed.xml" rel="self" type="application/rss+xml"/>
   <description>火入れの科学と、場をつくる哲学。海外BBQのすべてを発信するメディア。</description>
   <language>ja-JP</language>
-  <lastBuildDate>Mon, 07 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>BBQの片付けが遅い人へ——蓋付きグリルで洗い物を半分に減らす後処理設計</title>
+    <link>https://an-bbq.jp/journal/articles/covered-grill-cleanup-logic.html</link>
+    <guid>https://an-bbq.jp/journal/articles/covered-grill-cleanup-logic.html</guid>
+    <pubDate>Wed, 09 Dec 2026 07:00:00 +0900</pubDate>
+    <description>BBQの片付けに毎回30分以上かかるのは、直火グリルの構造的な問題かもしれません。蓋付きグリル(インダイレクト)なら油はねや焦げ付きが大幅に減り、余熱15分と水拭きで終わります。後処理が軽くなる理屈と、焼く前からできる仕込みを数値つきで解説します。</description>
+  </item>
   <item>
     <title>直火で黒焦げのBBQを卒業する——「中はカスカス」を終わらせる火入れの転換</title>
     <link>https://an-bbq.jp/journal/articles/escape-direct-fire-bbq.html</link>
