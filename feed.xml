@@ -6,7 +6,14 @@
   <atom:link href="https://an-bbq.jp/feed.xml" rel="self" type="application/rss+xml"/>
   <description>火入れの科学と、場をつくる哲学。海外BBQのすべてを発信するメディア。</description>
   <language>ja-JP</language>
-  <lastBuildDate>Wed, 09 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>BBQを男の趣味から家族の週末に変える——続ける人だけが決めている3つの仕組み</title>
+    <link>https://an-bbq.jp/journal/articles/bbq-family-weekend-habit.html</link>
+    <guid>https://an-bbq.jp/journal/articles/bbq-family-weekend-habit.html</guid>
+    <pubDate>Fri, 11 Dec 2026 07:00:00 +0900</pubDate>
+    <description>BBQが「たまにやる男のホビー」で終わってしまう原因と、家族の週末行事として定着させる3つの仕組みを解説。準備時間90分以内・3〜4時間完結・役割分担の設計を、具体的な数値と手順で紹介します。</description>
+  </item>
   <item>
     <title>BBQの片付けが遅い人へ——蓋付きグリルで洗い物を半分に減らす後処理設計</title>
     <link>https://an-bbq.jp/journal/articles/covered-grill-cleanup-logic.html</link>
