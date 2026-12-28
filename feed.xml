@@ -6,7 +6,14 @@
   <atom:link href="https://an-bbq.jp/feed.xml" rel="self" type="application/rss+xml"/>
   <description>火入れの科学と、場をつくる哲学。海外BBQのすべてを発信するメディア。</description>
   <language>ja-JP</language>
-  <lastBuildDate>Fri, 25 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Mon, 28 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>ベント調整でグリルの温度が「風の日だけ暴れる」を直す実践術</title>
+    <link>https://an-bbq.jp/journal/articles/vent-control-wind-stability.html</link>
+    <guid>https://an-bbq.jp/journal/articles/vent-control-wind-stability.html</guid>
+    <pubDate>Mon, 28 Dec 2026 07:00:00 +0900</pubDate>
+    <description>吸気口・排気口の開度でグリルの温度が決まる理屈と、120℃・150℃・230℃を安定させる具体的な開き方を数値で解説。風の日に温度が暴れる原因と対処まで一気通貫でまとめました。</description>
+  </item>
   <item>
     <title>スネークメソッドの炭が「後半ガクッと冷める」を直す——6時間を均一に保つ組み直し術</title>
     <link>https://an-bbq.jp/journal/articles/snake-method-temp-stability.html</link>
