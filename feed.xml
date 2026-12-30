@@ -6,7 +6,14 @@
   <atom:link href="https://an-bbq.jp/feed.xml" rel="self" type="application/rss+xml"/>
   <description>火入れの科学と、場をつくる哲学。海外BBQのすべてを発信するメディア。</description>
   <language>ja-JP</language>
-  <lastBuildDate>Mon, 28 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 07:00:00 +0900</lastBuildDate>
+  <item>
+    <title>肉の内部温度は「休ませ」で3〜5℃上がる——持ち上げ温度の逆算ガイド</title>
+    <link>https://an-bbq.jp/journal/articles/carryover-doneness-guide.html</link>
+    <guid>https://an-bbq.jp/journal/articles/carryover-doneness-guide.html</guid>
+    <pubDate>Wed, 30 Dec 2026 07:00:00 +0900</pubDate>
+    <description>肉の内部温度は火から下ろした後も余熱で上がり続けます。部位別の安全温度と食感が変わる境目に、休ませ中の持ち上がり(キャリーオーバー)を織り込んで逆算する方法を数値で解説します。</description>
+  </item>
   <item>
     <title>ベント調整でグリルの温度が「風の日だけ暴れる」を直す実践術</title>
     <link>https://an-bbq.jp/journal/articles/vent-control-wind-stability.html</link>
